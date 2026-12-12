@@ -1,4 +1,4 @@
-Lidia Sánchez Sánchez — GIS portfolio (British English)
+Lidia Sánchez Sánchez — GIS portfolio (English)
 
 Open index.html in a browser to view the portfolio. The folder contains the page, styles, CV and image assets used by the projects.
 
